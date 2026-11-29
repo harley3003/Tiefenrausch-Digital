@@ -23,4 +23,7 @@ Weitere geprüfte Tracks ohne Content ID (noch frei):
 - Post 16: „Uplifting Positive“ – Kulakovka (Pixabay, 2026/10/04/audio_6d34669c3b.mp3) → post-16/musik.webm
 - Post 18: „Lofi Midnight Club“ – alex-morgan (Pixabay, 2026/07/15/audio_53935e58bb.mp3) → post-18/musik.webm
 - Post 20: „Christmas“ – VibeHorn (Pixabay, 2026/11/12/audio_0ad73dfa02.mp3; frei geworden, da Reel 10 gelöscht) → post-20/musik.webm
-- Noch frei: Inspiring Piano – Kulakovka, Acoustic Guitar v2/v3 – tape-echo, Uplifting Corporate – prettyjohn1
+- Post 15: „Piano – Piano Music“ – PaulYudin (Pixabay, 2026/03/26/audio_67f68a854a.mp3)
+- Post 17: „Uplifting Corporate“ – prettyjohn1 (Pixabay, 2026/10/30/audio_7f143818a0.mp3)
+- Post 19: „Inspiring Piano“ – Kulakovka (Pixabay, 2026/10/04/audio_7a2fb1cbc8.mp3)
+- Noch frei: Acoustic Guitar v2/v3 – tape-echo, Relaxing Ambient – AtlasAudio (2026/11/04/audio_b31d8e159c.mp3), Autumn Piano Music – AtlasAudio (2026/10/16/audio_a2853b0209.mp3)

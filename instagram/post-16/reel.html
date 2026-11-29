@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<!-- Post 16 (Reel): Konflikte lösen – Streit-Reihe Teil 3: Geschwisterstreit. Hintergrund: Unsplash / Kailun Zhang. Musik: Uplifting Positive – Kulakovka / Pixabay -->
+<!-- Post 16 (Reel): Konflikte – Streit-Reihe Teil 3: Geschwisterstreit. Fotos: Unsplash. Musik: Uplifting Positive – Kulakovka / Pixabay -->
 <style>
   :root{ --navy:#0b1a2b; --deep:#06111d; --gold:#e0af5c; --cream:#fdf0dc; --muted:#b9c4d2; }
   *{margin:0;padding:0;box-sizing:border-box}
@@ -43,6 +43,14 @@
   body.s1 .stage{justify-content:flex-start;padding-top:40px}
   body.s1 .shade{background:linear-gradient(180deg,rgba(6,17,29,.92) 0%,rgba(6,17,29,.85) 38%,rgba(6,17,29,.25) 62%,rgba(6,17,29,.1) 80%,rgba(6,17,29,.5) 100%)}
   body.s7 .shade{background:rgba(6,17,29,.7)}
+
+  /* Vollbild-Foto pro Szene */
+  body.pic .stage{top:300px;bottom:250px;justify-content:flex-end}
+  body.pic .shade{background:linear-gradient(180deg,rgba(6,17,29,.55) 0%,rgba(6,17,29,.05) 22%,rgba(6,17,29,.1) 40%,rgba(6,17,29,.82) 62%,rgba(6,17,29,.96) 100%)}
+  body.pic .art{background-position:50% 50%}
+  body.pic h2,body.pic .why,body.pic .step{text-shadow:0 3px 18px rgba(0,0,0,.7)}
+  body.pic .why{color:#e6ecf3}
+  .kw{display:inline-block;padding:6px 26px;border-radius:18px;background:var(--gold);color:#06111d;font-family:"Segoe UI","Liberation Sans",Arial,sans-serif;letter-spacing:.06em}
 </style>
 </head>
 <body>
@@ -60,19 +68,19 @@
     <div class="step"><span class="n">1</span><span class="l">Schritt</span></div>
     <h2 class="serif">Erst trennen,<br><span class="gold">dann reden.</span></h2>
     
-    <div class="why">Wenn die Fetzen fliegen, hört niemand zu. Kurz auseinander, durchatmen – dann geht’s weiter.</div>
+    <div class="why">Wenn die Fetzen fliegen, hört niemand zu. Kurz auseinander, durchatmen.</div>
   </div>
   <div data-only="3">
     <div class="step"><span class="n">2</span><span class="l">Schritt</span></div>
     <h2 class="serif">Jeder erzählt –<br><span class="gold">ohne Unterbrechen.</span></h2>
     
-    <div class="why">Erst das eine Kind, dann das andere. Du hörst nur zu und fasst kurz zusammen.</div>
+    <div class="why">Erst das eine Kind, dann das andere. Du hörst nur zu.</div>
   </div>
   <div data-only="4">
     <div class="step"><span class="n">3</span><span class="l">Schritt</span></div>
     <h2 class="serif">„Was könnt ihr<br><span class="gold">jetzt tun?“</span></h2>
     
-    <div class="why">Lass die Kinder selbst eine Lösung finden. Was sie selbst vorschlagen, halten sie eher ein.</div>
+    <div class="why">Was Kinder selbst vorschlagen, halten sie eher ein.</div>
   </div>
   <div data-only="5">
     <div class="kicker">Wichtig</div>
@@ -85,9 +93,9 @@
   </div>
   <div data-only="7">
     <img class="logo" src="../../LOGO.png" alt="">
-    <h2 class="serif" style="text-align:center;font-size:66px">Speichern für<br><span class="gold">den nächsten Streit.</span></h2>
-    <div class="card"><div class="t">Worüber streiten deine Kinder am meisten?</div><div class="d">Schreib’s in die Kommentare</div></div>
-    <div class="card"><div class="t">Folge <span class="gold">@tiefenrausch_digital</span></div><div class="d">für mehr Frieden im Kinderzimmer</div></div>
+    <h2 class="serif" style="text-align:center;font-size:66px">Kommentiere<br><span class="kw">FRIEDEN</span></h2>
+    <div class="card"><div class="t">📩 Gratis: Streit-Spickzettel</div><div class="d">kommt automatisch per Nachricht – die besten Sätze für jeden Streit</div></div>
+    <div class="card"><div class="t">Folge <span class="gold">@tiefenrausch_digital</span></div><div class="d">damit die Nachricht bei dir ankommt</div></div>
   </div>
 </div>
 
@@ -97,6 +105,8 @@
   document.querySelectorAll('[data-only]').forEach(function(e){ if(+e.dataset.only===n) e.classList.add('v'); });
   if(n>=2 && n<=6) document.body.classList.add('dense');
   document.body.classList.add('s'+n);
+  if(n>=2 && n<=SCENES-1){document.body.classList.remove('dense');document.body.classList.add('pic');document.getElementById('art').style.backgroundImage='url(img-'+n+'.jpg)';}
+
   document.getElementById('bar').style.width=(n/SCENES*100)+'%';
 </script>
 </body>

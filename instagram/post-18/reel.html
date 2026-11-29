@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<!-- Post 18 (Reel): Psyche stärken – 5 Mini-Freuden im Dezember, die nichts kosten. Hintergrund: Unsplash / lilartsy. Musik: Lofi Midnight Club – alex-morgan / Pixabay -->
+<!-- Post 18 (Reel): Psyche – 5 Mini-Freuden im Dezember. Fotos: Unsplash. Musik: Lofi Midnight Club – alex-morgan / Pixabay -->
 <style>
   :root{ --navy:#0b1a2b; --deep:#06111d; --gold:#e0af5c; --cream:#fdf0dc; --muted:#b9c4d2; }
   *{margin:0;padding:0;box-sizing:border-box}
@@ -43,6 +43,14 @@
   body.s1 .stage{justify-content:flex-start;padding-top:40px}
   body.s1 .shade{background:linear-gradient(180deg,rgba(6,17,29,.92) 0%,rgba(6,17,29,.85) 38%,rgba(6,17,29,.25) 62%,rgba(6,17,29,.1) 80%,rgba(6,17,29,.5) 100%)}
   body.s7 .shade{background:rgba(6,17,29,.7)}
+
+  /* Vollbild-Foto pro Szene */
+  body.pic .stage{top:300px;bottom:250px;justify-content:flex-end}
+  body.pic .shade{background:linear-gradient(180deg,rgba(6,17,29,.55) 0%,rgba(6,17,29,.05) 22%,rgba(6,17,29,.1) 40%,rgba(6,17,29,.82) 62%,rgba(6,17,29,.96) 100%)}
+  body.pic .art{background-position:50% 50%}
+  body.pic h2,body.pic .why,body.pic .step{text-shadow:0 3px 18px rgba(0,0,0,.7)}
+  body.pic .why{color:#e6ecf3}
+  .kw{display:inline-block;padding:6px 26px;border-radius:18px;background:var(--gold);color:#06111d;font-family:"Segoe UI","Liberation Sans",Arial,sans-serif;letter-spacing:.06em}
 </style>
 </head>
 <body>
@@ -60,7 +68,7 @@
     <div class="step"><span class="n">1</span><span class="l">Mini-Freude</span></div>
     <h2 class="serif">Lichterspaziergang<br><span class="gold">nach dem Abendessen.</span></h2>
     
-    <div class="why">Warm anziehen, raus, beleuchtete Fenster zählen. Die Kinder lieben es.</div>
+    <div class="why">Warm anziehen, raus, beleuchtete Fenster zählen.</div>
   </div>
   <div data-only="3">
     <div class="step"><span class="n">2</span><span class="l">Mini-Freude</span></div>
@@ -72,7 +80,7 @@
     <div class="step"><span class="n">3</span><span class="l">Mini-Freude</span></div>
     <h2 class="serif">Ein Weihnachtslied<br><span class="gold">beim Aufräumen.</span></h2>
     
-    <div class="why">Laut aufdrehen und mitsingen. Plötzlich macht Aufräumen fast Spaß.</div>
+    <div class="why">Laut aufdrehen, mitsingen – plötzlich macht Aufräumen fast Spaß.</div>
   </div>
   <div data-only="5">
     <div class="step"><span class="n">4</span><span class="l">Mini-Freude</span></div>
@@ -84,13 +92,13 @@
     <div class="step"><span class="n">5</span><span class="l">Mini-Freude</span></div>
     <h2 class="serif">5 Minuten<br><span class="gold">nur für dich.</span></h2>
     
-    <div class="why">Fenster auf, Tee in der Hand, kurz nichts tun. Auch du verdienst eine Pause.</div>
+    <div class="why">Fenster auf, Tee in der Hand, kurz nichts tun.</div>
   </div>
   <div data-only="7">
     <img class="logo" src="../../LOGO.png" alt="">
-    <h2 class="serif" style="text-align:center;font-size:66px">Welche probierst du<br><span class="gold">heute aus?</span></h2>
-    <div class="card"><div class="t">Schreib die Nummer in die Kommentare</div><div class="d">1, 2, 3, 4 oder 5?</div></div>
-    <div class="card"><div class="t">Folge <span class="gold">@tiefenrausch_digital</span></div><div class="d">für mehr Ruhe im Dezember</div></div>
+    <h2 class="serif" style="text-align:center;font-size:66px">Kommentiere<br><span class="kw">ADVENT</span></h2>
+    <div class="card"><div class="t">📩 Gratis: 24 Mini-Freuden-Kalender</div><div class="d">kommt automatisch per Nachricht – eine kleine Freude für jeden Tag</div></div>
+    <div class="card"><div class="t">Folge <span class="gold">@tiefenrausch_digital</span></div><div class="d">damit die Nachricht bei dir ankommt</div></div>
   </div>
 </div>
 
@@ -100,6 +108,8 @@
   document.querySelectorAll('[data-only]').forEach(function(e){ if(+e.dataset.only===n) e.classList.add('v'); });
   if(n>=2 && n<=6) document.body.classList.add('dense');
   document.body.classList.add('s'+n);
+  if(n>=2 && n<=SCENES-1){document.body.classList.remove('dense');document.body.classList.add('pic');document.getElementById('art').style.backgroundImage='url(img-'+n+'.jpg)';}
+
   document.getElementById('bar').style.width=(n/SCENES*100)+'%';
 </script>
 </body>
