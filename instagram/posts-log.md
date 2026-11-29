@@ -17,5 +17,6 @@
 | 11 | 2026-11-27 | Reel | Psyche stärken | Mental Load: Dein Kopf hat 47 Tabs offen (Foto Hand schreibt im Dunkeln, Unsplash / Eugene Chystiakov; Musik Lofi Chill Vlog Beats – alex-morgan) | veröffentlicht 2026-11-27 (06:2x Uhr) | Media-ID 18122331995049133 (Link folgt) |
 | 12 | 2026-11-28 | Reel | Geld & Sparen | 4 Kerzen, 4 Umschläge – Advents-Budget (Foto Adventskranz, Unsplash / Daniel Seßler; Musik Feel Good – Easy_Eva) | geplant Sa 28.11. ca. 18:47 | – |
 | 13 | 2026-11-29 | Reel | Konflikte lösen | Streit unterm Weihnachtsbaum? 3 Absprachen (Foto Festtafel, Unsplash / krakenimages; Musik Christmas Children Background – VibeHorn) | geplant So 29.11. ca. 10:23 | – |
+| 14 | 2026-11-29 | Karussell | Psyche stärken | Adventsstress: 5 Wege, wie du ruhig durch die Adventszeit kommst (Entwurf lief lokal als „11“; Hintergrund: Foto Tasse vor Kerzen, Unsplash / Doriana Popa; ohne Musik) | freigegeben 29.11. – Veröffentlichung von Instagram blockiert (Anfrage-Limit), später erneut versuchen | – |
 
 Format-Regel: Reel und Karussell wechseln sich ab. Nächstes Format = Gegenteil der letzten Zeile. Musik wird seit 26.11. fest ins Video eingebaut (lizenzfrei, Pixabay, jedes Reel anders).
