@@ -18,3 +18,9 @@ Weitere geprüfte Tracks ohne Content ID (noch frei):
 - Lofi Midnight Club – alex-morgan – https://pixabay.com/music/lofi-lofi-midnight-club-568164/
 - Acoustic Guitar Version 2 / 3 – tape-echo
 - Uplifting Corporate – prettyjohn1 – https://pixabay.com/music/corporate-uplifting-corporate-629150/
+
+## Woche 30.11.–06.12.
+- Post 16: „Uplifting Positive“ – Kulakovka (Pixabay, 2026/10/04/audio_6d34669c3b.mp3) → post-16/musik.webm
+- Post 18: „Lofi Midnight Club“ – alex-morgan (Pixabay, 2026/07/15/audio_53935e58bb.mp3) → post-18/musik.webm
+- Post 20: „Christmas“ – VibeHorn (Pixabay, 2026/11/12/audio_0ad73dfa02.mp3; frei geworden, da Reel 10 gelöscht) → post-20/musik.webm
+- Noch frei: Inspiring Piano – Kulakovka, Acoustic Guitar v2/v3 – tape-echo, Uplifting Corporate – prettyjohn1

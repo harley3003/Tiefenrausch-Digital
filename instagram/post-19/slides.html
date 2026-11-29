@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- Post 19 (Karussell): Konflikte – Partner hilft nicht mit? So sagst du es ohne Streit. Foto: Unsplash / ariyan Dv -->
+<meta charset="utf-8">
+<style>
+  :root{
+    --navy:#0b1a2b; --deep:#06111d; --gold:#e0af5c; --cream:#fdf0dc; --muted:#a9b6c6;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1350px;overflow:hidden}
+  body{background:#06111d;color:var(--cream);font-family:"Segoe UI",Arial,sans-serif}
+  .slide{display:none;position:relative;width:1080px;height:1350px;padding:110px 100px}
+  .slide.on{display:flex;flex-direction:column}
+  .serif{font-family:Georgia,"Times New Roman",serif}
+  .kicker{color:var(--gold);letter-spacing:.32em;font-size:26px;font-weight:600;text-transform:uppercase}
+  h1{font-size:96px;line-height:1.05;font-weight:700}
+  h2{font-size:72px;line-height:1.1;font-weight:700}
+  .gold{color:var(--gold)}
+  p.lead{font-size:38px;line-height:1.45;color:var(--muted)}
+  .foot{position:absolute;left:100px;right:100px;bottom:80px;display:flex;justify-content:space-between;align-items:center;font-size:26px;color:var(--muted);z-index:3}
+  .dots{display:flex;gap:12px}
+  .dots i{width:12px;height:12px;border-radius:50%;background:#33475e;display:block}
+  .dots i.on{background:var(--gold)}
+  .card{border:2px solid rgba(224,175,92,.35);border-radius:28px;padding:40px 46px;background:rgba(6,17,29,.55);margin-bottom:30px}
+  .card .t{font-size:42px;font-weight:700;margin-bottom:10px}
+  .card .d{font-size:32px;line-height:1.4;color:var(--muted)}
+  .num{font-size:30px;color:var(--gold);font-weight:700;letter-spacing:.2em;margin-bottom:18px}
+  .big{font-family:Georgia,serif;font-size:190px;line-height:1;color:var(--gold);opacity:.9;margin-bottom:34px;font-variant-numeric:lining-nums}
+  .soft h2{font-size:84px}
+  .soft p.lead{font-size:42px;color:#c9d3df}
+  .nowrap{white-space:nowrap}
+  .cta .card{padding:30px 40px;margin-bottom:22px}
+  .swipe{color:var(--gold);font-size:30px;font-weight:600;letter-spacing:.08em}
+  .ex{font-size:34px;line-height:1.4;color:var(--cream);border-left:5px solid var(--gold);padding:8px 0 8px 28px;margin-top:40px;font-style:italic}
+  .center{justify-content:center;padding-bottom:180px}
+  /* Foto-Hintergrund + dunkle Überlagerung */
+  .photo{position:absolute;inset:0;background:url(bg.jpg) center 40%/cover no-repeat}
+  .shade{position:absolute;inset:0}
+  .slide>*{position:relative;z-index:2}
+  .slide .photo,.slide .shade{position:absolute;z-index:0}
+  .hook .shade{background:linear-gradient(180deg,rgba(6,17,29,.50) 0%,rgba(11,26,43,.55) 40%,rgba(6,17,29,.93) 78%,rgba(6,17,29,.97) 100%)}
+  .soft .photo{filter:blur(12px) saturate(.75);transform:scale(1.08)}
+  .soft .shade{background:linear-gradient(180deg,rgba(11,26,43,.68) 0%,rgba(6,17,29,.86) 100%)}
+</style>
+</head>
+<body>
+<section class="slide hook" data-n="1">
+  <div class="photo"></div><div class="shade"></div>
+  <img src="../../LOGO.png" style="width:280px;margin:0 auto;display:block" alt="">
+  <div style="margin-top:auto">
+    <div class="kicker">Streit-Reihe · Teil 4</div>
+    <h1 class="serif" style="margin-top:28px">„Nie hilfst du<br><span class="gold">im Haushalt!“</span></h1>
+    <p class="lead" style="margin-top:40px;color:var(--cream)">Klingt vertraut? So sagst du es, ohne dass es kracht.</p>
+  </div>
+  <div style="margin-top:60px;margin-bottom:70px" class="swipe">WISCHEN →</div>
+</section>
+
+<section class="slide soft center" data-n="2">
+  <div class="photo"></div><div class="shade"></div>
+  <div class="big">✗</div>
+  <h2 class="serif">Warum der Satz<br><span class="gold">nicht funktioniert</span></h2>
+  <p class="lead" style="margin-top:34px">„Nie“ und „immer“ greifen den ganzen Menschen an. Der andere verteidigt sich – statt zuzuhören.</p>
+</section>
+
+<section class="slide soft center" data-n="3">
+  <div class="photo"></div><div class="shade"></div>
+  <div class="big">01</div>
+  <h2 class="serif">Beschreiben,<br><span class="gold">nicht bewerten</span></h2>
+  <p class="lead" style="margin-top:34px">Sag, was du siehst – ohne Vorwurf.</p>
+  <div class="ex">„Die Spülmaschine ist seit gestern voll.“</div>
+</section>
+
+<section class="slide soft center" data-n="4">
+  <div class="photo"></div><div class="shade"></div>
+  <div class="big">02</div>
+  <h2 class="serif">Sag, wie es<br><span class="gold">dir geht</span></h2>
+  <p class="lead" style="margin-top:34px">Gefühle kann man nicht widerlegen. Das macht das Gespräch weicher.</p>
+  <div class="ex">„Ich fühle mich gerade ziemlich allein mit dem Haushalt.“</div>
+</section>
+
+<section class="slide soft center" data-n="5">
+  <div class="photo"></div><div class="shade"></div>
+  <div class="big">03</div>
+  <h2 class="serif">Bitte um<br><span class="gold">etwas Konkretes</span></h2>
+  <p class="lead" style="margin-top:34px">Nicht „Hilf mal mehr“, sondern eine klare, machbare Bitte.</p>
+  <div class="ex">„Kannst du heute Abend die Küche übernehmen?“</div>
+</section>
+
+<section class="slide soft center" data-n="6">
+  <div class="photo"></div><div class="shade"></div>
+  <div class="big">+</div>
+  <h2 class="serif">Und dann:<br><span class="gold">Danke sagen.</span></h2>
+  <p class="lead" style="margin-top:34px">Wer gesehen wird, macht es gern wieder. Ein ehrliches Danke ist der beste Kitt für eine gerechte Aufteilung.</p>
+</section>
+
+<section class="slide hook" data-n="7">
+  <div class="photo"></div><div class="shade" style="background:rgba(6,17,29,.84)"></div>
+  <img src="../../LOGO.png" style="width:190px;margin:-30px auto 0;display:block" alt="">
+  <h2 class="serif" style="text-align:center;margin-top:20px">Klar sagen.<br><span class="gold">Fair teilen.</span></h2>
+  <div style="margin-top:44px" class="cta">
+    <div class="card" style="text-align:center"><div class="t">Folge <span class="gold">@tiefenrausch_digital</span></div><div class="d">jeden Tag ein Tipp, der dir den Alltag leichter macht</div></div>
+    <div class="card" style="text-align:center"><div class="t">Schick das deinem Partner 😉</div><div class="d">oder speichere es für das nächste Gespräch</div></div>
+    <div class="card" style="text-align:center"><div class="t">Wer macht bei euch die Küche?</div><div class="d">Schreib’s in die Kommentare</div></div>
+  </div>
+</section>
+
+<div class="foot">
+  <span>@tiefenrausch_digital</span>
+  <div class="dots" id="dots"></div>
+</div>
+
+<script>
+  var n = parseInt((location.hash||'#1').slice(1),10)||1;
+  document.querySelectorAll('.slide').forEach(function(s){ if(+s.dataset.n===n) s.classList.add('on'); });
+  var d=document.getElementById('dots');
+  for(var i=1;i<=7;i++){ var e=document.createElement('i'); if(i===n) e.className='on'; d.appendChild(e); }
+</script>
+</body>
+</html>
