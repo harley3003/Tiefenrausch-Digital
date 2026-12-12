@@ -28,4 +28,4 @@
 Format-Regel (neu ab 29.11.): Nur noch Reels – Karussells erreichten 0–6 Aufrufe. Jede Szene eigenes Foto, CTA „Kommentiere KEYWORD“ → Gratis-PDF per DM (ManyChat), Freebies in instagram/freebies/. Früher: Reel und Karussell wechseln sich ab. Nächstes Format = Gegenteil der letzten Zeile. Musik wird seit 26.11. fest ins Video eingebaut (lizenzfrei, Pixabay, jedes Reel anders).
 
 ## Neustart ab 12.12.2026 (nur noch Geld/Umschlagmethode für Mamas – siehe Projekt-Doc instagram-neustart-dezember-2026)
-| 22 | 2026-12-12 | Reel | Geld & Sparen | Erstes Reel im neuen Stil: echte Hände füllen Umschläge (Video vom Inhaber), Hook „Mama, am 20. ist dein Konto schon wieder leer?“, 3 Schritte; Musik Lofi Chill Vlog Beats – alex-morgan + Original-Rascheln; Freebie BUDGET | geplant 12.12. ca. 19:00 | – |
+| 22 | 2026-12-12 | Reel | Geld & Sparen | Erstes Reel im neuen Stil: echte Hände füllen Umschläge (Video vom Inhaber), Hook „Mama, am 20. ist dein Konto schon wieder leer?“, 3 Schritte; Musik Lofi Chill Vlog Beats – alex-morgan + Original-Rascheln; Freebie BUDGET | veröffentlicht Sa 12.12. ca. 19:00 | Media-ID 18156765295554827 |
