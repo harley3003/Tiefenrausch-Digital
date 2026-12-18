@@ -27,3 +27,13 @@ Weitere geprüfte Tracks ohne Content ID (noch frei):
 - Post 17: „Uplifting Corporate“ – prettyjohn1 (Pixabay, 2026/10/30/audio_7f143818a0.mp3)
 - Post 19: „Inspiring Piano“ – Kulakovka (Pixabay, 2026/10/04/audio_7a2fb1cbc8.mp3)
 - Noch frei: Acoustic Guitar v2/v3 – tape-echo, Relaxing Ambient – AtlasAudio (2026/11/04/audio_b31d8e159c.mp3), Autumn Piano Music – AtlasAudio (2026/10/16/audio_a2853b0209.mp3)
+
+## Woche 18.–24.12. (alle geprüft: kein „Content ID Registered“)
+- Post 23: „Lofi Christmas“ – ZephiraMusic – https://pixabay.com/music/lofi-lofi-christmas-613825/
+- Post 24: „Happy Ukulele Version 1“ – BombinSound – https://pixabay.com/music/happy-childrens-tunes-happy-ukulele-version-1-537785/
+- Post 25: „Lofi Coffee Shop“ – alex-morgan – https://pixabay.com/music/lofi-lofi-coffee-shop-568150/
+- Post 26: „Cozy Lofi Christmas“ – Eduard_Perelyhin – https://pixabay.com/music/christmas-cozy-lofi-christmas-646710/
+- Post 27: „Christmas“ – AtlasAudio – https://pixabay.com/music/christmas-christmas-650271/
+- Post 28: „Lofi Christmas Music“ – alex-morgan – https://pixabay.com/music/modern-jazz-lofi-christmas-music-552764/
+- Post 29: „Christmas Piano“ – Slowtel – https://pixabay.com/music/christmas-christmas-piano-644206/
+- Noch frei (geprüft): Lofi Study Rainy Night – alex-morgan, Happy Ukulele / Version 2 – BombinSound

@@ -29,3 +29,12 @@ Format-Regel (neu ab 29.11.): Nur noch Reels – Karussells erreichten 0–6 Auf
 
 ## Neustart ab 12.12.2026 (nur noch Geld/Umschlagmethode für Mamas – siehe Projekt-Doc instagram-neustart-dezember-2026)
 | 22 | 2026-12-12 | Reel | Geld & Sparen | Erstes Reel im neuen Stil: echte Hände füllen Umschläge (Video vom Inhaber), Hook „Mama, am 20. ist dein Konto schon wieder leer?“, 3 Schritte; Musik Lofi Chill Vlog Beats – alex-morgan + Original-Rascheln; Freebie BUDGET | veröffentlicht Sa 12.12. ca. 19:00 | Media-ID 18156765295554827 |
+
+## Woche 18.–24.12.2026 – automatisch geplant (tägl. 19:00 über geplante Aufgaben, Freigabe vom Inhaber am 18.12. erteilt)
+| 23 | 2026-12-18 | Reel | Geld & Sparen | Was kostet euch Weihnachten wirklich? (600 € Beispiel-Familie; Frage MEHR/WENIGER); neuer Stil 10 s, Schnitt alle 1,2–1,5 s, Loop; Fotos Unsplash je Szene; Musik Lofi Christmas – ZephiraMusic; Freebie BUDGET | geplant 19:00 | – |
+| 24 | 2026-12-19 | Reel | Geld & Sparen | POV: Geschenke-Umschlag leer, 3 Geschenke fehlen – 3 Lösungen (Frage JA/NEIN); neuer Stil 10 s, Schnitt alle 1,2–1,5 s, Loop; Fotos Unsplash je Szene; Musik Happy Ukulele Version 1 – BombinSound; Freebie BUDGET | geplant 19:00 | – |
+| 25 | 2026-12-20 | Reel | Geld & Sparen | Sonntags-Kassensturz (Serie): Umschlag-Stände mit Balken (Frage: welcher am leersten); neuer Stil 10 s, Schnitt alle 1,2–1,5 s, Loop; Fotos Unsplash je Szene; Musik Lofi Coffee Shop – alex-morgan; Freebie BUDGET | geplant 19:00 | – |
+| 26 | 2026-12-21 | Reel | Geld & Sparen | Schick das deinem Partner: 3 Geldregeln für die Feiertage; neuer Stil 10 s, Schnitt alle 1,2–1,5 s, Loop; Fotos Unsplash je Szene; Musik Cozy Lofi Christmas – Eduard_Perelyhin; Freebie BUDGET | geplant 19:00 | – |
+| 27 | 2026-12-22 | Reel | Geld & Sparen | Geldgeschenk von Oma → eigener Spar-Umschlag fürs Kind (Frage SPAREN/AUSGEBEN); neuer Stil 10 s, Schnitt alle 1,2–1,5 s, Loop; Fotos Unsplash je Szene; Musik Christmas – AtlasAudio; Freebie BUDGET | geplant 19:00 | – |
+| 28 | 2026-12-23 | Reel | Geld & Sparen | Umschlagmethode ohne Bargeld: Unterkonten (Frage BAR/KARTE); neuer Stil 10 s, Schnitt alle 1,2–1,5 s, Loop; Fotos Unsplash je Szene; Musik Lofi Christmas Music – alex-morgan; Freebie BUDGET | geplant 19:00 | – |
+| 29 | 2026-12-24 | Reel | Geld & Sparen | Der wichtigste Umschlag an Heiligabend: Zeit (Frage: ein Wort); neuer Stil 10 s, Schnitt alle 1,2–1,5 s, Loop; Fotos Unsplash je Szene; Musik Christmas Piano – Slowtel; Freebie BUDGET | geplant 19:00 | – |
