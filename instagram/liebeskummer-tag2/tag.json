@@ -1,0 +1,16 @@
+{"tag":2,"musik":"../post-19/musik.webm","musikStart":1,
+"folien":[
+{"foto":"foto-1.jpg","text":"unten","zeilen":[["w","Du tippst.\nDu löschst."],["g","Du tippst wieder."]]},
+{"foto":"foto-2.jpg","text":"unten","zeilen":[["w","Du willst gar nicht schreiben."],["g","Du willst, dass es kurz aufhört wehzutun."]]},
+{"foto":"foto-3.jpg","text":"unten","zeilen":[["w","Der Drang ist wie eine Welle."],["g","Er steigt. Er bricht.\nEr geht vorbei."],["s","Meistens wird er schwächer, wenn du ihm nicht sofort nachgibst. Genau diese Zeit brauchst du."]]},
+{"foto":"foto-4.jpg","text":"unten","zeilen":[["k","DER 10-MINUTEN-TRICK"],["g","Du darfst schreiben.\nNur nicht jetzt."],["s","Stell dir einen Timer auf 10 Minuten. Bis er klingelt, schickst du nichts ab."]]},
+{"foto":"foto-5.jpg","text":"oben","dunkel":0.92,"zeilen":[["w","In den 10 Minuten:"],["l","Schreib alles auf. Auf Papier, nicht in den Chat."],["l","Leg das Handy in ein anderes Zimmer."],["l","Der Timer klingelt? Lies deinen Zettel. Dann entscheide neu."],["k","Immer noch schlimm? Nochmal 10."]]},
+{"foto":"foto-6.jpg","text":"unten","zeilen":[["k","MORGEN · 21 UHR"],["w","Heiligabend ohne euch.\nWas du tust, wenn es plötzlich still wird."],["k","Folge, damit du Tag 3 nicht verpasst.\nTag 1 findest du im Profil."]]}
+],
+"reel":[
+{"foto":"foto-1.jpg","text":"unten","sek":2.1,"zeilen":[["w","Du tippst.\nDu löschst."],["g","Du tippst wieder."]]},
+{"foto":"foto-2.jpg","text":"unten","sek":1.4,"zeilen":[["g","Schick es noch nicht ab."]]},
+{"foto":"foto-4.jpg","text":"unten","sek":1.8,"zeilen":[["w","Stell dir einen Timer."],["g","10 Minuten."]]},
+{"foto":"foto-3.jpg","text":"unten","sek":1.9,"zeilen":[["w","Der Drang ist wie eine Welle."],["g","Er geht vorbei."]]},
+{"foto":"foto-5.jpg","text":"oben","sek":2.0,"zeilen":[["w","Danach entscheidest du."],["g","Nicht der Drang."]]}
+]}

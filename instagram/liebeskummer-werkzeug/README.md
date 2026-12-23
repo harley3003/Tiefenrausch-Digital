@@ -1,0 +1,9 @@
+# Liebeskummer-Serie: Bauwerkzeug
+
+`node build.js ../liebeskummer-tagN` liest `tag.json` im Zielordner und erzeugt dort:
+- `Liebeskummer-TagN-1.jpg` … (Karussell, 1080×1350)
+- `reel.mp4` (1080×1920, 30 fps, Musik fest eingebaut)
+
+Fotos liegen als `foto-*.jpg` im Zielordner (Unsplash, ca. 1600 px breit). Musik: Pfad `musik` in `tag.json`, relativ zum Zielordner.
+Text: `\n` = Zeilenumbruch. Zeilenarten: `w` weiß, `g` gold groß, `s` klein, `k` Kennzeile, `l` Listenpunkt.
+Braucht: node mit Playwright, ffmpeg.
