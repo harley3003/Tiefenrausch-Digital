@@ -20,7 +20,7 @@ const css=`${[500,600,700,800].map(font).join('')}
 .wi{position:absolute;right:90px;bottom:80px;font-weight:600;font-size:32px;color:#cfc8bb}
 .reel .t{left:90px;right:150px}.reel .t.oben{top:330px}.reel .t.unten{bottom:560px}.reel .w{font-size:74px}.reel .g{font-size:104px}.reel .top{top:230px}`;
 const lines=a=>a.map(([k,t],i)=>k==='l'?`<div class=l><b>${a.slice(0,i+1).filter(x=>x[0]==='l').length}</b>${esc(t)}</div>`:`<div class=${k}>${esc(t)}</div>`).join('');
-const shade=(pos,d)=>`linear-gradient(${pos==='oben'?'to bottom':'to top'},rgba(5,11,20,${d}) 0%,rgba(5,11,20,${d*.85}) 38%,rgba(5,11,20,.18) 75%,rgba(5,11,20,.3) 100%)`;
+const shade=(pos,d)=>`linear-gradient(to bottom,rgba(5,11,20,.7) 0%,rgba(5,11,20,.55) 14%,rgba(5,11,20,0) 28%),linear-gradient(${pos==='oben'?'to bottom':'to top'},rgba(5,11,20,${d}) 0%,rgba(5,11,20,${d*.85}) 38%,rgba(5,11,20,.18) 75%,rgba(5,11,20,.3) 100%)`;
 const page_=(b,cls='')=>`<!doctype html><meta charset=utf-8><style>${css}</style><body class="${cls}">${b}`;
 const data=f=>`data:image/jpeg;base64,${fs.readFileSync(path.join(dir,f)).toString('base64')}`;
 (async()=>{
@@ -39,8 +39,8 @@ const data=f=>`data:image/jpeg;base64,${fs.readFileSync(path.join(dir,f)).toStri
   await p.evaluate(()=>document.fonts.ready);
   const N=Math.round(s.sek*FPS);
   for(let i=0;i<N;i++){
-   await p.evaluate(([i,N,first])=>{b.style.transform=`scale(${1.02+.09*i/N})`;
-    [...t.children].forEach((e,j)=>{const a=first&&j===0?1:Math.min(1,Math.max(0,(i-j*13)/6));e.style.opacity=a;e.style.transform=`translateY(${(1-a)*18}px)`})},[i,N,k===0||s===cfg.reel[0]]);
+   await p.evaluate(([i,N,first,sofort,zoom])=>{b.style.transform=`scale(${1.02+zoom*i/N})`;
+    [...t.children].forEach((e,j)=>{const a=sofort||(first&&j===0)?1:Math.min(1,Math.max(0,(i-j*13)/6));e.style.opacity=a;e.style.transform=`translateY(${(1-a)*18}px)`})},[i,N,s===cfg.reel[0],!!s.sofort,s.zoom??.09]);
    await p.screenshot({path:`${tmp}/${String(k++).padStart(5,'0')}.jpg`,type:'jpeg',quality:92});}
  }
  await br.close();

@@ -1,0 +1,16 @@
+{"tag":3,"musik":"../post-15/musik.webm","musikStart":1,
+"folien":[
+{"foto":"foto-1.jpg","text":"unten","zeilen":[["w","Alle feiern."],["g","Und bei dir ist es plötzlich still."]]},
+{"foto":"foto-2.jpg","text":"unten","zeilen":[["g","Heute darf es wehtun."],["s","Du musst nicht fröhlich sein. Und du musst niemandem etwas vorspielen."]]},
+{"foto":"foto-3.jpg","text":"unten","zeilen":[["k","WENN ES STILL WIRD"],["g","Mach heute etwas anders als letztes Jahr."],["s","Anderer Raum. Andere Musik. Anderes Essen. Was neu ist, gehört nur dir."]]},
+{"foto":"foto-4.jpg","text":"oben","dunkel":0.92,"zeilen":[["w","Dein Plan für heute Abend:"],["l","Schreib jemandem: „Heute ist schwer. Hast du kurz Zeit?“"],["l","Mach dir etwas Warmes und zünde eine Kerze an."],["l","Leg eine Uhrzeit fest, ab der das Handy im anderen Zimmer liegt."]]},
+{"foto":"foto-5.jpg","text":"unten","dunkel":0.92,"zeilen":[["w","Es ist ein einziger Abend."],["g","Du musst nur durch diesen."],["s","Zu schwer allein? TelefonSeelsorge:\n0800 111 0 111. Kostenlos, auch heute Nacht."]]},
+{"foto":"foto-6.jpg","text":"unten","dunkel":0.92,"zeilen":[["k","MORGEN · 21 UHR"],["w","„Und, wo ist denn …?“\nDrei Antworten, wenn die Familie nach deinem Ex fragt."],["k","Folge, damit du Tag 4 nicht verpasst.\nTag 1 und 2 findest du im Profil."]]}
+],
+"reel":[
+{"foto":"foto-2.jpg","text":"unten","sek":1.2,"sofort":true,"zoom":0.2,"zeilen":[["w","Heiligabend."],["g","Zum ersten Mal allein."]]},
+{"foto":"foto-1.jpg","text":"unten","sek":1.5,"zeilen":[["w","Alle feiern."],["g","Bei dir ist es still."]]},
+{"foto":"foto-3.jpg","text":"unten","sek":1.6,"zeilen":[["g","Mach heute etwas anders."]]},
+{"foto":"foto-4.jpg","text":"oben","sek":1.9,"zeilen":[["w","Anderer Raum.\nAndere Musik."],["g","Dein Abend."]]},
+{"foto":"foto-5.jpg","text":"unten","sek":2.0,"zeilen":[["w","Es ist ein Abend."],["g","Du musst nur durch diesen."]]}
+]}
