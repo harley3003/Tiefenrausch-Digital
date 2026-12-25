@@ -1,0 +1,16 @@
+{"tag":4,"musik":"../post-18/musik.webm","musikStart":1,
+"folien":[
+{"foto":"foto-1.jpg","text":"unten","dunkel":0.95,"zeilen":[["g","„Und, wo ist denn …?“"],["w","Eine Frage. Und am ganzen Tisch wird es still."]]},
+{"foto":"foto-2.jpg","text":"unten","dunkel":0.95,"zeilen":[["g","Du schuldest niemandem die ganze Geschichte."],["s","Auch nicht an Weihnachten. Auch nicht, wenn gerade alle schauen."]]},
+{"foto":"foto-3.jpg","text":"unten","dunkel":0.96,"zeilen":[["k","ANTWORT 1 · KURZ"],["g","„Wir sind nicht mehr zusammen.“"],["s","Punkt. Und dann fragst du nach den Kartoffeln."]]},
+{"foto":"foto-4.jpg","text":"oben","zeilen":[["k","ANTWORT 2 · KLAR"],["g","„Darüber möchte ich heute nicht reden.“"],["s","Freundlich, bestimmt und ohne Entschuldigung."]]},
+{"foto":"foto-5.jpg","text":"unten","dunkel":0.95,"zeilen":[["k","ANTWORT 3 · EHRLICH"],["g","„Es tut noch weh. Nimmst du mich kurz in den Arm?“"],["s","Für den einen Menschen am Tisch, dem du vertraust."]]},
+{"foto":"foto-6.jpg","text":"unten","zeilen":[["k","MORGEN · 21 UHR"],["w","3 Uhr nachts.\nWarum es dann am schlimmsten ist. Und was du tun kannst."],["k","Folge, damit du Tag 5 nicht verpasst.\nTag 1 bis 3 findest du im Profil."]]}
+],
+"reel":[
+{"foto":"foto-1.jpg","text":"unten","dunkel":0.9,"sek":1.4,"sofort":true,"zoom":0.2,"zeilen":[["g","„Und, wo\nist denn …?“"]]},
+{"foto":"foto-2.jpg","text":"unten","dunkel":0.9,"sek":1.4,"zeilen":[["w","Der ganze Tisch"],["g","schaut dich an."]]},
+{"foto":"foto-3.jpg","text":"unten","dunkel":0.95,"sek":1.9,"zeilen":[["w","Du schuldest niemandem"],["g","die ganze Geschichte."]]},
+{"foto":"foto-4.jpg","text":"oben","sek":1.6,"zeilen":[["w","Sag einfach:"],["g","„Heute nicht.“"]]},
+{"foto":"foto-5.jpg","text":"unten","dunkel":0.92,"sek":1.9,"zeilen":[["w","Und dann:"],["g","„Gibst du mir die Kartoffeln?“"]]}
+]}
