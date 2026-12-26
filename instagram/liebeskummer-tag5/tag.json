@@ -1,0 +1,16 @@
+{"tag":5,"musik":"../Musik-lizenzfrei/guitar.webm","musikStart":1,
+"folien":[
+{"foto":"foto-1.jpg","text":"oben","dunkel":0.8,"zeilen":[["w","3 Uhr nachts."],["g","Du bist wach.\nUnd alles ist wieder da."]]},
+{"foto":"foto-2.jpg","text":"unten","dunkel":0.95,"zeilen":[["k","WARUM GERADE NACHTS?"],["g","Tagsüber lenkt dich alles ab. Nachts nichts."],["s","Du bist müde und allein mit deinen Gedanken. Und niemand widerspricht ihnen."]]},
+{"foto":"foto-3.jpg","text":"unten","zeilen":[["g","Nachts wirkt alles endgültiger, als es ist."],["s","„Ich finde nie wieder jemanden“ ist um 3 Uhr ein Gefühl. Kein Fakt."]]},
+{"foto":"foto-4.jpg","text":"unten","dunkel":0.95,"zeilen":[["w","Wenn du wach liegst:"],["l","Schreib den Gedanken auf. Ein Satz reicht. Den Rest klärst du morgen."],["l","Atme 4 Sekunden ein und 6 Sekunden aus. Zehnmal."],["l","Schläfst du nach etwa 20 Minuten nicht? Steh kurz auf. Wenig Licht, kein Handy."]]},
+{"foto":"foto-5.jpg","text":"unten","dunkel":0.97,"zeilen":[["k","EINE REGEL FÜR DIE NACHT"],["g","Nach Mitternacht wird nichts entschieden."],["s","Keine Nachricht. Kein Blick ins Profil. Kein Urteil über dein Leben."]]},
+{"foto":"foto-6.jpg","text":"unten","dunkel":0.97,"zeilen":[["k","MORGEN · 21 UHR"],["w","Du erinnerst dich nur noch an das Schöne?\nDann brauchst du die ehrliche Liste."],["k","Folge, damit du Tag 6 nicht verpasst.\nTag 1 bis 4 findest du im Profil."]]}
+],
+"reel":[
+{"foto":"foto-1.jpg","text":"oben","dunkel":0.6,"sek":1.4,"sofort":true,"zoom":0.2,"zeilen":[["w","3 Uhr nachts."],["g","Du bist wieder wach."]]},
+{"foto":"foto-3.jpg","text":"unten","sek":1.7,"zeilen":[["w","Nachts wirkt alles"],["g","endgültiger, als es ist."]]},
+{"foto":"foto-5.jpg","text":"unten","dunkel":0.92,"sek":1.6,"zeilen":[["g","Also entscheide nachts nichts."]]},
+{"foto":"foto-4.jpg","text":"unten","sek":1.7,"zeilen":[["w","Schreib es auf."],["g","Lies es morgen neu."]]},
+{"foto":"foto-7.jpg","text":"unten","sek":1.8,"zeilen":[["w","Atme lange aus."],["g","Auch diese Nacht geht vorbei."]]}
+]}
