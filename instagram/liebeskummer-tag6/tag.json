@@ -1,0 +1,14 @@
+{"tag":6,"musik":"../post-11/musik.webm","musikStart":1,
+"folien":[
+{"foto":"foto-1.jpg","text":"unten","zeilen":[["w","Dein Kopf zeigt dir gerade"],["g","nur die schönen Szenen."]]},
+{"foto":"foto-2.jpg","text":"unten","zeilen":[["k","WAS DU VERMISST"],["g","Das Lachen.\nDie Nachrichten.\nDen Sonntagmorgen."],["s","Das war echt. Aber es war nicht alles."]]},
+{"foto":"foto-3.jpg","text":"unten","lage":"72% center","zeilen":[["k","WAS DU VERGISST"],["g","Das Warten.\nDie Ausreden.\nZu zweit allein sein."],["s","Vielleicht war es bei dir etwas anderes. Du weißt, was."]]},
+{"foto":"foto-4.jpg","text":"unten","dunkel":0.96,"zeilen":[["w","Deine ehrliche Liste:"],["l","Schreib 3 Dinge auf, die du vermisst."],["l","Schreib 3 Dinge auf, die dir gefehlt haben."],["l","Lies beide Seiten, bevor du wieder eine Nachricht tippst."]]},
+{"foto":"foto-5.jpg","text":"oben","dunkel":0.93,"zeilen":[["g","Du darfst es vermissen. Und trotzdem ehrlich sein."],["s","Die Liste macht niemanden schlecht. Sie zeigt dir nur das ganze Bild."]]},
+{"foto":"foto-6.jpg","text":"unten","dunkel":0.95,"zeilen":[["k","MORGEN · 21 UHR"],["w","Euer Lied läuft im Supermarkt.\nWas du mit Liedern und Orten machst, die noch wehtun."],["k","Folge, damit du Tag 7 nicht verpasst.\nTag 1 bis 5 findest du im Profil."]]}
+],
+"reel":[
+{"foto":"foto-1.jpg","text":"unten","dunkel":0.75,"sek":3.0,"sofort":true,"zoom":0.15,"tempo":0.75,"zeilen":[["w","Was du vermisst:"],["n","Das Lachen."],["n","Die Nachrichten."],["n","Den Sonntagmorgen."]]},
+{"foto":"foto-3.jpg","lage":"72% center","text":"unten","sek":3.6,"sofort":true,"tempo":0.6,"zeilen":[["w","Was du vergisst:"],["n","Das Warten."],["n","Die Ausreden."],["n","Zu zweit allein sein."]]},
+{"foto":"foto-4.jpg","text":"unten","sek":2.0,"zeilen":[["w","Schreib beides auf."],["g","Dann siehst du das ganze Bild."]]}
+]}

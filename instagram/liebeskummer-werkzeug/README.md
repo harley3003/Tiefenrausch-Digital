@@ -8,3 +8,4 @@ Fotos liegen als `foto-*.jpg` im Zielordner (Unsplash, ca. 1600 px breit). Musik
 Text: `\n` = Zeilenumbruch. Zeilenarten: `w` weiß, `g` gold groß, `s` klein, `k` Kennzeile, `l` Listenpunkt.
 Braucht: node mit Playwright, ffmpeg.
 Reel-Szenen: `sofort: true` zeigt den ganzen Text ab dem ersten Bild, `zoom` stellt die Stärke der Bildbewegung ein (Standard 0.09).
+Zeilenart `n` (nur Reel) tippt den Text Buchstabe für Buchstabe, `tempo` = Buchstaben pro Bild (Standard 1). Dazu `sofort: true` setzen.

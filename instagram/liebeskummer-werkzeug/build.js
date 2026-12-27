@@ -17,9 +17,11 @@ const css=`${[500,600,700,800].map(font).join('')}
 .w{font-weight:600;font-size:62px;line-height:1.2}.g{font-weight:800;font-size:84px;line-height:1.12;color:#E0B060}
 .s{font-weight:500;font-size:42px;line-height:1.35}.k{font-weight:700;font-size:34px;color:#E0B060;letter-spacing:.5px}
 .l{font-weight:500;font-size:42px;line-height:1.3;padding-left:66px;position:relative}.l b{position:absolute;left:0;color:#E0B060;font-weight:800}
+.n{font-weight:700;font-size:80px;line-height:1.15;color:#E0B060}.n u{text-decoration:none}
 .wi{position:absolute;right:90px;bottom:80px;font-weight:600;font-size:32px;color:#cfc8bb}
 .reel .t{left:90px;right:150px}.reel .t.oben{top:330px}.reel .t.unten{bottom:560px}.reel .w{font-size:74px}.reel .g{font-size:104px}.reel .top{top:230px}`;
-const lines=a=>a.map(([k,t],i)=>k==='l'?`<div class=l><b>${a.slice(0,i+1).filter(x=>x[0]==='l').length}</b>${esc(t)}</div>`:`<div class=${k}>${esc(t)}</div>`).join('');
+const tippen=t=>[...t].map(c=>`<u style="opacity:0">${esc(c)}</u>`).join('');
+const lines=a=>a.map(([k,t],i)=>k==='l'?`<div class=l><b>${a.slice(0,i+1).filter(x=>x[0]==='l').length}</b>${esc(t)}</div>`:`<div class=${k}>${k==='n'?tippen(t):esc(t)}</div>`).join('');
 const shade=(pos,d)=>`linear-gradient(to bottom,rgba(5,11,20,.7) 0%,rgba(5,11,20,.55) 14%,rgba(5,11,20,0) 28%),linear-gradient(${pos==='oben'?'to bottom':'to top'},rgba(5,11,20,${d}) 0%,rgba(5,11,20,${d*.85}) 38%,rgba(5,11,20,.18) 75%,rgba(5,11,20,.3) 100%)`;
 const page_=(b,cls='')=>`<!doctype html><meta charset=utf-8><style>${css}</style><body class="${cls}">${b}`;
 const data=f=>`data:image/jpeg;base64,${fs.readFileSync(path.join(dir,f)).toString('base64')}`;
@@ -37,10 +39,10 @@ const data=f=>`data:image/jpeg;base64,${fs.readFileSync(path.join(dir,f)).toStri
  for(const s of cfg.reel){
   await p.setContent(page_(`<div class=bg id=b style="background-image:url(${data(s.foto)});background-position:${s.lage||'center'};will-change:transform"></div><div class=sh style="background:${shade(s.text,s.dunkel??.8)}"></div><div class=top><span>LIEBESKUMMER · TAG ${cfg.tag}</span></div><div class="t ${s.text}" id=t>${lines(s.zeilen)}</div>`,'reel'));
   await p.evaluate(()=>document.fonts.ready);
-  const N=Math.round(s.sek*FPS);
+  const N=Math.round(s.sek*FPS),tempo=s.tempo||1;
   for(let i=0;i<N;i++){
-   await p.evaluate(([i,N,first,sofort,zoom])=>{b.style.transform=`scale(${1.02+zoom*i/N})`;
-    [...t.children].forEach((e,j)=>{const a=sofort||(first&&j===0)?1:Math.min(1,Math.max(0,(i-j*13)/6));e.style.opacity=a;e.style.transform=`translateY(${(1-a)*18}px)`})},[i,N,s===cfg.reel[0],!!s.sofort,s.zoom??.09]);
+   await p.evaluate(([i,N,first,sofort,zoom,tempo])=>{document.querySelectorAll('.n u').forEach((e,j)=>e.style.opacity=j<=i*tempo?1:0);b.style.transform=`scale(${1.02+zoom*i/N})`;
+    [...t.children].forEach((e,j)=>{const a=sofort||(first&&j===0)?1:Math.min(1,Math.max(0,(i-j*13)/6));e.style.opacity=a;e.style.transform=`translateY(${(1-a)*18}px)`})},[i,N,s===cfg.reel[0],!!s.sofort,s.zoom??.09,tempo]);
    await p.screenshot({path:`${tmp}/${String(k++).padStart(5,'0')}.jpg`,type:'jpeg',quality:92});}
  }
  await br.close();
