@@ -1,0 +1,14 @@
+{"tag":7,"musik":"../Musik-lizenzfrei/lofi.webm","musikStart":1,
+"folien":[
+{"foto":"foto-1.jpg","text":"unten","dunkel":0.95,"zeilen":[["w","Du stehst im Supermarkt."],["g","Dann läuft euer Lied."]]},
+{"foto":"foto-2.jpg","text":"unten","dunkel":0.9,"zeilen":[["g","Ein paar Töne. Und alles ist wieder da."],["s","Musik hängt eng an Erinnerungen. Du bist nicht schwach. Dein Kopf verbindet nur."]]},
+{"foto":"foto-3.jpg","text":"unten","dunkel":0.96,"zeilen":[["w","Wenn es dich erwischt:"],["l","Sag dir: „Das ist unser Lied. Deshalb tut es gerade weh.“"],["l","Schau dich um und zähl 5 Dinge, die du siehst."],["l","Geh raus oder bleib. Beides ist okay."]]},
+{"foto":"foto-4.jpg","text":"unten","dunkel":0.97,"zeilen":[["k","EURE LIEDER"],["g","Pack sie weg. Nicht für immer."],["s","Raus aus den Favoriten, rein in eine eigene Playlist. Du entscheidest, wann du sie wieder hörst."]]},
+{"foto":"foto-5.jpg","text":"unten","dunkel":0.96,"zeilen":[["k","EURE ORTE"],["g","Geh mit jemand anderem hin."],["s","Euer Café kann wieder einfach ein Café werden. Fang mit dem leichtesten Ort an."]]},
+{"foto":"foto-6.jpg","text":"unten","dunkel":0.96,"zeilen":[["k","MORGEN · 21 UHR"],["w","Du schaust wieder nach, ob dein Ex online war.\nSo hörst du damit auf, ohne zu blockieren."],["k","Folge, damit du Tag 8 nicht verpasst.\nTag 1 bis 6 findest du im Profil."]]}
+],
+"reel":[
+{"foto":"foto-1.jpg","text":"unten","dunkel":0.88,"sek":2.2,"sofort":true,"zoom":0.18,"tempo":0.75,"zeilen":[["w","Du stehst im Supermarkt."],["n","Dann läuft euer Lied."]]},
+{"foto":"foto-2.jpg","text":"unten","sek":2.0,"sofort":true,"tempo":0.8,"zeilen":[["w","Ein paar Töne."],["n","Und alles ist wieder da."]]},
+{"foto":"foto-4.jpg","text":"unten","dunkel":0.94,"sek":2.0,"zeilen":[["w","Pack das Lied weg."],["g","Nicht für immer. Nur für jetzt."]]}
+]}
