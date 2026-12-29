@@ -1,0 +1,14 @@
+{"tag":8,"musik":"../post-16/musik.webm","musikStart":1,
+"folien":[
+{"foto":"foto-1.jpg","lage":"100% center","text":"unten","dunkel":0.96,"zeilen":[["w","Du schaust nur kurz nach."],["g","Zuletzt online: 23:47."]]},
+{"foto":"foto-4.jpg","text":"oben","dunkel":0.95,"zeilen":[["g","Und dein Kopf erfindet den Rest."],["s","Mit wem? Warum so spät? Eine Uhrzeit beantwortet keine dieser Fragen. Sie hält dich nur wach."]]},
+{"foto":"foto-2.jpg","text":"unten","dunkel":0.98,"zeilen":[["k","WHATSAPP"],["g","Mach die Anzeige aus."],["l","Einstellungen, Datenschutz, „Zuletzt online und online“."],["l","„Zuletzt online“ auf „Niemand“, „Online“ auf „Wie zuletzt online“."],["l","Jetzt siehst du es auch bei deinem Ex nicht mehr."]]},
+{"foto":"foto-3.jpg","text":"unten","dunkel":0.98,"zeilen":[["k","INSTAGRAM"],["g","Stummschalten statt entfolgen."],["l","Profil öffnen und auf „Gefolgt“ tippen."],["l","„Stummschalten“ wählen, für Beiträge und Stories."],["l","Dein Ex bekommt davon keine Nachricht."]]},
+{"foto":"foto-5.jpg","text":"unten","dunkel":0.96,"zeilen":[["w","Und wenn der Daumen wieder zuckt?"],["g","Handy hinlegen. Einmal ums Haus."],["s","Du musst nicht für immer aufhören. Nur dieses eine Mal."]]},
+{"foto":"foto-6.jpg","text":"oben","dunkel":0.92,"zeilen":[["k","MORGEN · 21 UHR"],["w","Du hast doch geschrieben.\nWas du jetzt tust, statt dich zu schämen."],["k","Folge, damit du Tag 9 nicht verpasst.\nTag 1 bis 7 findest du im Profil."]]}
+],
+"reel":[
+{"foto":"foto-1.jpg","lage":"88% center","text":"oben","dunkel":0.85,"sek":2.8,"sofort":true,"zoom":0.15,"tempo":0.7,"zeilen":[["w","Du schaust nur kurz nach."],["n","Zuletzt online: 23:47."]]},
+{"foto":"foto-4.jpg","text":"oben","dunkel":0.88,"sek":2.8,"sofort":true,"tempo":0.7,"zeilen":[["w","Und dann liegst du wach:"],["n","Mit wem? Warum so spät?"]]},
+{"foto":"foto-3.jpg","text":"unten","dunkel":0.94,"sek":2.8,"zeilen":[["w","So hörst du damit auf,"],["g","ohne zu blockieren."],["s","Schritt für Schritt im Karussell von heute."]]}
+]}
