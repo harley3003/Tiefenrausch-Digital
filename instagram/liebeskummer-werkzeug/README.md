@@ -9,3 +9,4 @@ Text: `\n` = Zeilenumbruch. Zeilenarten: `w` weiß, `g` gold groß, `s` klein, `
 Braucht: node mit Playwright, ffmpeg.
 Reel-Szenen: `sofort: true` zeigt den ganzen Text ab dem ersten Bild, `zoom` stellt die Stärke der Bildbewegung ein (Standard 0.09).
 Zeilenart `n` (nur Reel) tippt den Text Buchstabe für Buchstabe, `tempo` = Buchstaben pro Bild (Standard 1). Dazu `sofort: true` setzen.
+Zeilenart `c` ist eine Nachrichtenblase (tippt sich im Reel wie `n`), `z` die kleine Zeile darunter, z. B. „Gelesen · 23:52“, die im Reel nach dem Tippen erscheint.

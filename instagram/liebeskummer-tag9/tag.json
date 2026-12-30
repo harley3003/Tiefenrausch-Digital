@@ -1,0 +1,14 @@
+{"tag":9,"musik":"../post-17/musik.webm","musikStart":1,
+"folien":[
+{"foto":"foto-1.jpg","lage":"25% center","text":"unten","dunkel":0.94,"zeilen":[["c","Ich vermisse dich."],["z","Gelesen · 23:52"],["w","Du hast doch geschrieben."],["g","Und jetzt schämst du dich."]]},
+{"foto":"foto-2.jpg","text":"unten","dunkel":0.95,"zeilen":[["g","Du fängst nicht wieder bei null an."],["s","Du hast jemanden vermisst und es gesagt. Mehr ist nicht passiert."]]},
+{"foto":"foto-3.jpg","text":"unten","dunkel":0.96,"zeilen":[["w","Die nächsten 24 Stunden:"],["l","Schick nichts hinterher. Keine Erklärung, keine Entschuldigung."],["l","Archivier den Chat, damit du nicht auf die Antwort starrst."],["l","Erzähl es einem Menschen, der dich mag."]]},
+{"foto":"foto-4.jpg","text":"oben","dunkel":0.96,"zeilen":[["k","ES KOMMT EINE ANTWORT?"],["g","Schlaf eine Nacht drüber."],["s","Du musst nicht sofort reagieren. Morgen liest du sie mit klarerem Kopf."]]},
+{"foto":"foto-5.jpg","text":"unten","dunkel":0.97,"zeilen":[["k","ES KOMMT KEINE?"],["g","Das tut weh. Aber es sagt nichts über deinen Wert."],["s","Leg das Handy heute Nacht in ein anderes Zimmer."]]},
+{"foto":"foto-6.jpg","text":"unten","dunkel":0.95,"zeilen":[["k","MORGEN · 21 UHR"],["w","Silvester, 0:00 Uhr.\nWas du tust, statt deinem Ex zu schreiben."],["k","Folge, damit du Tag 10 nicht verpasst.\nTag 1 bis 8 findest du im Profil."]]}
+],
+"reel":[
+{"foto":"foto-1.jpg","lage":"25% center","text":"unten","dunkel":0.88,"sek":3.0,"sofort":true,"zoom":0.12,"tempo":0.6,"zeilen":[["w","Du hast doch geschrieben."],["c","Ich vermisse dich."],["z","Gelesen · 23:52"]]},
+{"foto":"foto-2.jpg","text":"unten","dunkel":0.9,"sek":2.4,"sofort":true,"tempo":0.8,"zeilen":[["w","Keine Antwort."],["n","Nur diese Scham."]]},
+{"foto":"foto-3.jpg","text":"unten","dunkel":0.92,"sek":2.8,"zeilen":[["g","Du fängst nicht wieder bei null an."],["s","Was jetzt hilft, steht im Karussell von heute."]]}
+]}
