@@ -1,0 +1,15 @@
+{"tag":10,"musik":"../post-25/reel-musik.mp4","musikStart":1,
+"folien":[
+{"foto":"foto-1.jpg","text":"unten","dunkel":0.94,"zeilen":[["w","Silvester, 0:00 Uhr."],["g","Du willst deinem Ex schreiben."]]},
+{"foto":"foto-2.jpg","text":"unten","dunkel":0.97,"zeilen":[["g","Um Mitternacht fühlt sich alles größer an."],["s","Alle umarmen sich, und du vermisst genau einen Menschen. Das ist kein Zeichen. Das ist Silvester."]]},
+{"foto":"foto-3.jpg","text":"unten","dunkel":0.95,"zeilen":[["w","Dein Plan für 23:50 Uhr:"],["l","Such dir einen Menschen aus, dem du um 0:00 Uhr schreibst. Nicht dein Ex."],["l","Tipp die Nachricht schon fertig."],["l","Abschicken, Handy weg, bis zum Morgen."]]},
+{"foto":"foto-4.jpg","text":"unten","dunkel":0.97,"zeilen":[["k","DEIN EX SCHREIBT DIR?"],["g","„Frohes Neues“ ist noch kein Neuanfang."],["s","Oft ist es nur ein Gruß. Du darfst ihn bis morgen stehen lassen."]]},
+{"foto":"foto-5.jpg","text":"unten","dunkel":0.97,"zeilen":[["k","DU BIST HEUTE ALLEIN?"],["g","Du musst nicht bis zwölf wach bleiben."],["s","Film an, Decke drüber, früh schlafen. Das neue Jahr kommt auch so."]]},
+{"foto":"foto-6.jpg","text":"unten","dunkel":0.96,"zeilen":[["k","MORGEN · 21 UHR"],["w","Neujahr.\nDer einzige Vorsatz, den du mit Liebeskummer brauchst."],["k","Folge, damit du Tag 11 nicht verpasst.\nTag 1 bis 9 findest du im Profil."]]}
+],
+"reel":[
+{"foto":"foto-1.jpg","text":"unten","dunkel":0.8,"sek":1.5,"sofort":true,"zoom":0.12,"zeilen":[["w","Silvester, 0:00 Uhr."],["g","Alle umarmen sich."]]},
+{"foto":"foto-4.jpg","text":"unten","dunkel":0.9,"sek":1.5,"sofort":true,"zoom":0.1,"zeilen":[["g","Und du greifst zum Handy."]]},
+{"foto":"foto-7.jpg","text":"unten","dunkel":0.9,"sek":1.7,"sofort":true,"zoom":0.1,"zeilen":[["w","Schreib heute Nacht nicht deinem Ex."]]},
+{"foto":"foto-3.jpg","text":"unten","dunkel":0.9,"sek":3.0,"sofort":true,"zoom":0.1,"zeilen":[["w","Schreib dem Menschen,"],["g","der dir zuletzt zugehört hat."]]}
+]}
