@@ -1,0 +1,15 @@
+{"tag":11,"musik":"../post-12/musik.webm","musikStart":1,
+"folien":[
+{"foto":"foto-1.jpg","text":"unten","dunkel":0.94,"zeilen":[["w","Neujahr."],["g","Und es tut immer noch weh."]]},
+{"foto":"foto-2.jpg","text":"unten","dunkel":0.97,"zeilen":[["g","Ein neues Jahr heilt nichts über Nacht."],["s","Du machst nichts falsch, nur weil du heute noch traurig bist."]]},
+{"foto":"foto-3.jpg","text":"unten","dunkel":0.97,"zeilen":[["k","DER EINZIGE VORSATZ"],["g","„Ich schaffe heute.“"],["s","Nicht das ganze Jahr. Nicht für immer. Nur diesen einen Tag."]]},
+{"foto":"foto-4.jpg","text":"unten","dunkel":0.97,"zeilen":[["w","Dafür reicht heute:"],["l","Einmal etwas Warmes essen."],["l","Zehn Minuten an die frische Luft."],["l","Einem Menschen antworten, der nach dir gefragt hat."]]},
+{"foto":"foto-5.jpg","text":"unten","dunkel":0.96,"zeilen":[["g","Morgen nimmst du ihn dir wieder vor."],["s","Mehr musst du am 1. Januar nicht wissen."]]},
+{"foto":"foto-6.jpg","text":"unten","dunkel":0.95,"zeilen":[["k","MORGEN · 21 UHR"],["w","Warum ist Schluss?\nWas du tust, wenn du nie eine ehrliche Antwort bekommst."],["k","Folge, damit du Tag 12 nicht verpasst.\nTag 1 bis 10 findest du im Profil."]]}
+],
+"reel":[
+{"foto":"foto-1.jpg","text":"oben","dunkel":0.85,"sek":1.6,"sofort":true,"zoom":0.12,"zeilen":[["w","Neujahr."],["g","Und es tut immer noch weh."]]},
+{"foto":"foto-2.jpg","text":"unten","dunkel":0.92,"sek":1.5,"sofort":true,"zoom":0.1,"zeilen":[["w","Du brauchst keine zehn Vorsätze."]]},
+{"foto":"foto-3.jpg","text":"unten","dunkel":0.94,"sek":1.9,"sofort":true,"zoom":0.1,"zeilen":[["w","Nur diesen einen:"],["g","„Ich schaffe heute.“"]]},
+{"foto":"foto-6.jpg","text":"unten","dunkel":0.92,"sek":2.8,"sofort":true,"zoom":0.1,"zeilen":[["w","Morgen, Tag 12:"],["g","„Warum ist Schluss?“"],["s","Folge, damit du ihn nicht verpasst."]]}
+]}
